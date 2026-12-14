@@ -15,3 +15,5 @@ Momentum is equal to mass times velocity (p=mv). A small paperclip weighs about 
 
 ## Conclusion
 Although things with matter cannot travel the speed of light, as you approach the speed of light some weird effects occur. Examples include time dilation and space contraction due to relativity, high radiation due to the Doppler effect, and having small things pack a big punch. All in all, if you want to travel near the speed of light you better be very prepared.
+
+Also, fun fact: if you travel at about 86.8% of the speed of light time will be twice as fast for you as a stationary observer.
