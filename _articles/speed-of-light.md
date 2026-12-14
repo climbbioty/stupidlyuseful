@@ -2,7 +2,7 @@
 layout: article
 title: The speed of light
 topic_id: niche-nature
-description: WHat to know before you plan your trip back in time
+description: What to know before you plan your trip back in time
 ---
 
 ## Doppler effect
