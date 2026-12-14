@@ -2,7 +2,7 @@
 layout: article
 title: Polar bears
 topic_id: weird-wildlife
-description: some random facts that might be useful in the arctic
+description: Some random facts that might be useful in the arctic
 ---
 
 ## Rhyme
