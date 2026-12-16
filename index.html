@@ -15,6 +15,10 @@ title: Home
 <main class="directory">
   <h1>Stupidly Useful</h1>
   <h2>All the facts about situations you will never be in.</h2>
+  
+  <p class="notice">
+  This site is being worked on. Information may change, be inaccurate, or just be generally terrible but it should all be entertaining.
+</p>
 
   {% for category in site.data.categories %}
     <section class="directory-group" id="{{ category.title | slugify }}">
