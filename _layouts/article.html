@@ -4,10 +4,6 @@ layout: default
 <main class="page">
   <a class="site-name" href="{{ '/' | relative_url }}">Stupidly Useful</a>
 
-  <p class="notice">
-    This page is being worked on. The information may change.
-  </p>
-
   {% assign topic_page = site.topics | where: "topic_id", page.topic_id | first %}
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
