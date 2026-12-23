@@ -5,7 +5,7 @@ topic_id: inaccessible-infrastructure
 description: Now you're stuck in a store after closing
 ---
 
-##Fun Ideas (that you prolly shouldn't do)
+## Fun Ideas (that you prolly shouldn't do)
 1. Eat the food
 2. Try all the bedding
 3. Use all the tools to build an awesome fort
@@ -16,7 +16,7 @@ description: Now you're stuck in a store after closing
 
 There are lots of others but these are some good ones
 
-##What you should actually do
+## What you should actually do
 1. Stay calm
 2. Try to find someone like a security guard
 3. Call someone to help
