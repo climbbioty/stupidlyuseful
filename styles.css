@@ -167,6 +167,12 @@ body {
 }
 
 .site-name {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1000;
+
+  /* keep your existing logo styles here */
   color: var(--ink);
   font-weight: 800;
   text-decoration: none;
